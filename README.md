@@ -9,6 +9,8 @@ Mellomlager foran PDL. Appene i team SAS henter personopplysninger og identer fr
 | speed-api | [api](api) | Svarer med personopplysninger og identer, fra mellomlageret eller fra PDL |
 | speed-async | [async](async) | Tømmer mellomlageret når PDL melder om endringer på en person |
 
+Imagene heter `sp-speed-api` og `sp-speed-async` etter repoet, men Nais-applikasjonene heter av historiske grunner `speed-api` og `speed-async` og ikke `sp-speed-api` og `sp-speed-async`.
+
 ## Integrasjoner
 
 ### speed-api

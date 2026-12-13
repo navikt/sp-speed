@@ -1,4 +1,4 @@
-rootProject.name = "speed - når fart gjelder!"
+rootProject.name = "sp-speed-parent"
 include(
     "api",
     "async",

@@ -1,14 +1,13 @@
 plugins {
-    id("no.nav.sykepenger.deployable")
+    id("no.nav.sykepenger.gradle-plugins.deployable")
 }
 
 sykepengerDeployable {
     mainClass = "no.nav.helse.speed.api.AppKt"
-    imageName = "helse-speed-api"
 }
 
 dependencies {
-    implementation(libs.sykepengerLibs.logging)
+    implementation(libs.sp.libs.logging)
 
     api(libs.jedis)
 

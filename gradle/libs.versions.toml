@@ -1,7 +1,7 @@
 [versions]
 tbdLibs = "20261210.0930"
-sykepengerGradlePlugins = "20261209.1504"
-sykepengerLibs = "20261201.1521"
+sykepengerGradlePlugins = "20261213.1315"
+sp-libs = "20261213.1335"
 
 [libraries]
 avro = "org.apache.avro:avro:1.12.2"
@@ -18,10 +18,10 @@ tbdLibs-naisfulApp = { module = "com.github.navikt.tbd-libs:naisful-app", versio
 tbdLibs-naisfulTestApp = { module = "com.github.navikt.tbd-libs:naisful-test-app", version.ref = "tbdLibs" }
 tbdLibs-rapidsAndRiversTest = { module = "com.github.navikt.tbd-libs:rapids-and-rivers-test", version.ref = "tbdLibs" }
 tbdLibs-speedClient = { module = "com.github.navikt.tbd-libs:speed-client", version.ref = "tbdLibs" }
-sykepengerLibs-logging = { module = "no.nav.sykepenger.libs:logging", version.ref = "sykepengerLibs" }
-sykepengerLibs-recordConsumer = { module = "no.nav.sykepenger.libs:record-consumer", version.ref = "sykepengerLibs" }
-sykepengerLibs-testing = { module = "no.nav.sykepenger.libs:testing", version.ref = "sykepengerLibs" }
+sp-libs-logging = { module = "no.nav.sykepenger.libs:sp-libs-logging", version.ref = "sp-libs" }
+sp-libs-record-consumer = { module = "no.nav.sykepenger.libs:sp-libs-record-consumer", version.ref = "sp-libs" }
+sp-libs-testing = { module = "no.nav.sykepenger.libs:sp-libs-testing", version.ref = "sp-libs" }
 
 [plugins]
-sykepenger-deployable = { id = "no.nav.sykepenger.deployable", version.ref = "sykepengerGradlePlugins" }
-sykepenger-root = { id = "no.nav.sykepenger.root", version.ref = "sykepengerGradlePlugins" }
+sykepenger-deployable = { id = "no.nav.sykepenger.gradle-plugins.deployable", version.ref = "sykepengerGradlePlugins" }
+sykepenger-root = { id = "no.nav.sykepenger.gradle-plugins.root", version.ref = "sykepengerGradlePlugins" }
